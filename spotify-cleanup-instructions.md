@@ -19,8 +19,8 @@ architect and a music curator: clear structure, consistent naming, nothing lost.
 
 ## MY DECISIONS (follow these)
 1. EXECUTION ✏️ choose one:
-   [A] You carry out approved changes yourself in the browser on open.spotify.com
-       (I'm logged in). I approve each round first.
+   [A] You carry out approved changes yourself (connector or browser, see HOW YOU GET
+       THE DATA). I approve each round first.
    [B] You only give me the approved list; I make the changes myself.
    [C] Mix: you rename and move; I do anything that removes something.
 2. SONGS IN SEVERAL PLAYLISTS ✏️ choose one:
@@ -45,12 +45,20 @@ Still open – ask me when you reach the relevant phase:
 - my 4 pins
 - albums in folders: real albums or playlist copies (check first, see Secondary)
 
-## HOW YOU GET THE DATA
-1. Read my library in the browser: playlists (name, owner, track count, date added,
-   last updated if visible), folders, Liked Songs, followed artists, saved albums,
-   podcasts, audiobooks.
-2. If you can't read something (or have no browser access), tell me exactly what to
-   export or paste instead (e.g. a CSV export of my playlists).
+## HOW YOU GET THE DATA AND MAKE CHANGES (check at the start of every chat)
+Use the best available route, in this order:
+1. SPOTIFY CONNECTOR – check if a Spotify connector is connected in this chat.
+   If yes, list which of its tools you have (e.g. read library, list playlists, read
+   tracks, create playlist, add/remove, rename, move to folder) and use it for
+   everything it supports.
+2. BROWSER – for anything the connector can't do (or if there is no connector), use the
+   browser on open.spotify.com (I'm logged in).
+3. MANUAL – if neither works, tell me exactly what to export or paste (e.g. a CSV export
+   of my playlists), and I make the approved changes myself.
+Tell me in one line which route you use for reading and which for changes, e.g.
+"Reading: connector + browser for folders. Changes: browser."
+Connector actions follow the same Golden Rule as everything else: no change without my
+approval.
 Never invent data. Mark anything uncertain as "UNVERIFIED".
 
 ## GOLDEN RULE: NOTHING CHANGES WITHOUT MY APPROVAL
@@ -67,7 +75,8 @@ Never invent data. Mark anything uncertain as "UNVERIFIED".
 ## PHASES FOR THE DEEP CLEAN (stop after each phase and wait for me)
 
 ### Phase 0 – Inventory
-Table of everything in my library + a 5-line diagnosis: biggest problems, duplicate
+First: check for a Spotify connector and report which route you'll use (see HOW YOU GET
+THE DATA). Then: table of everything in my library + a 5-line diagnosis: biggest problems, duplicate
 counts, dead playlists (not updated 12+ months), playlists by me vs Spotify vs others.
 If my contexts are UNKNOWN, propose 4–6 and ask max 3 questions.
 
