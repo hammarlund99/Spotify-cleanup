@@ -79,7 +79,7 @@ Approve 1, 3. Skip 2.
 
 **3. Create a Claude Project** and paste the whole file into its instructions.
 
-**4. Log in** to [open.spotify.com](https://open.spotify.com) in the browser Claude uses.
+**4. Connect Spotify** – Claude checks for a **Spotify connector** first and uses it for everything it supports. For the rest (or if you have no connector), it uses the browser, so also log in to [open.spotify.com](https://open.spotify.com) in the browser Claude uses.
 
 **5. Start a chat** in the Project and type:
 
@@ -88,7 +88,7 @@ Start Phase 0
 ```
 
 > [!TIP]
-> No browser access for Claude? It still works. Claude asks you to paste or export your playlists, and you click through the approved changes yourself.
+> No connector and no browser access for Claude? It still works. Claude asks you to paste or export your playlists, and you click through the approved changes yourself.
 
 ---
 
@@ -139,8 +139,10 @@ Each run ends with a **snapshot log** (`spotify-log-YYYY-MM-DD.md`). Save it in 
 <br>
 
 - A Claude account with **Projects**.
-- For Claude to read and change your library itself: Claude with browser access (e.g. the built-in browser in the Claude desktop app, or Claude in Chrome), logged in to open.spotify.com.
-- Without browser access: Claude asks you to paste or export your playlists, and you make the approved changes yourself.
+- For Claude to read and change your library itself:
+  1. the **Spotify connector** in Claude (used first, for whatever it supports), and/or
+  2. Claude with browser access (e.g. the built-in browser in the Claude desktop app, or Claude in Chrome), logged in to open.spotify.com – used for everything the connector can't do.
+- Without either: Claude asks you to paste or export your playlists, and you make the approved changes yourself.
 
 </details>
 
